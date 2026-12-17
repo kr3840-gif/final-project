@@ -1,0 +1,189 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f8fb;
+color: #333333;
+margin: 0;
+text-align: center;
+}
+header {
+background-color: #005b7f;
+color: white;
+padding: 30px;
+}
+nav {
+background-color: #003f5c;
+padding: 15px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+}
+img {
+max-width: 100%;
+height: auto;
+border-radius: 10px;
+margin-top: 25px;
+} 
+section {
+background-color: white;
+max-width: 800px;
+margin: 25px auto;
+padding: 20px;
+border-radius: 10px;
+}
+footer {
+background-color: #005b7f;
+color: white;
+padding: 20px;
+}
+
+footer a {
+color: white;
+}
+nav a:hover {
+text-decoration: underline;
+color: #ffdd57;
+}
+
+h2, h3 {
+color: #005b7f;
+}
+
+p {
+line-height: 1.6;
+}
+
+ul {
+display: inline-block;
+text-align: left;
+}
+
+li {
+margin-bottom: 8px;
+}/* AI assistance: ChatGPT suggested CSS Grid
+for a responsive two-column layout. */
+
+main {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 25px;
+max-width: 1100px;
+margin: 25px auto;
+padding: 20px;
+align-items: center;
+}
+
+main img {
+justify-self: center;
+margin-top: 0;
+}
+
+main section {
+margin: 0;
+min-width: 0;
+}
+
+audio {
+max-width: 100%;
+}
+
+summary {
+cursor: pointer;
+color: #005b7f;
+font-weight: bold;
+margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+main {
+grid-template-columns: 1fr;
+padding: 10px;
+}
+
+nav a {
+display: block;
+margin: 10px;
+}
+}
+/* ChatGPT assistance with font sizes
+and interactive link states */
+
+h1 {
+font-size: 2rem;
+}
+
+h2 {
+font-size: 1.5rem;
+}
+
+h3 {
+font-size: 1.25rem;
+}
+
+p {
+font-size: 1rem;
+}
+
+nav a:link {
+color: white;
+}
+
+nav a:visited {
+color: #dbeafe;
+}
+
+nav a:hover {
+color: #ffdd57;
+text-decoration: underline;
+}
+
+nav a:active {
+color: #ffcc99;
+}
+
+nav a:focus-visible {
+outline: 3px solid white;
+outline-offset: 4px;
+}
+/* Open Sans from Google Fonts
+AI assistance with @font-face setup */
+
+@font-face {
+font-family: "Open Sans";
+src: url("OpenSans.ttf") format("truetype");
+font-weight: 300 800;
+font-style: normal;
+font-display: swap;
+}
+
+body {
+font-family: "Open Sans", Arial, sans-serif;
+}
+/* ChatGPT assistance with accessible
+text resizing and button styling */
+
+html.large-text {
+font-size: 125%;
+}
+
+#textButton {
+background-color: white;
+color: #003f5c;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+font-size: 1rem;
+font-weight: bold;
+cursor: pointer;
+}
+
+#textButton:hover {
+background-color: #ffdd57;
+}
+
+#textButton:focus-visible {
+outline: 3px solid white;
+outline-offset: 4px;
+}
